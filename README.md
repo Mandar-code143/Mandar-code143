@@ -118,7 +118,7 @@ https://github.com/Mandar-code143/Satellite-Frame-Interpolation
 
 **🌐 Live Demo**
 
-https://satellite-frame-interpolation-satellite-lxq43r8mm.vercel.app/inspect
+https://satellite-frame-interpolation-satel.vercel.app/
 
 ---
 
